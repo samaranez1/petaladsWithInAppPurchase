@@ -1,3 +1,18 @@
+## AAR files
+
+The plugin ships two builds in `addons/GodotPetal/bin/`:
+
+- `GodotPetal-debug.aar`: used for debug exports and testing
+  on a device. Includes debug info and verbose logging.
+- `GodotPetal-release.aar`: used for release exports. Optimized
+  for production, with minimal logging.
+
+Godot selects the correct file automatically based on your
+export mode. Keep both files in the `bin/` folder.
+Before publishing a release build, replace the test ad unit
+IDs with your real Petal Ads unit IDs.
+
+
 # GodotPetal
 
 Godot 4.7.2 Android v2 plugin for Huawei Petal Ads and In-App Purchases.
