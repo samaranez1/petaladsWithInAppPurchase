@@ -30,8 +30,14 @@ jobs:
       - name: Assemble plugin AARs
         run: gradle --no-daemon :plugin:assemble
 
+      - name: List output
+        run: |
+          find addons demo/addons -name "*.aar"
+          ls -R addons/GodotPetal
+
       - name: Upload Godot addon
         uses: actions/upload-artifact@v4
         with:
           name: GodotPetal-addon
-          path: demo/addons/GodotPetal
+          path: addons/GodotPetal
+          if-no-files-found: error
