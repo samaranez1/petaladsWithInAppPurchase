@@ -45,12 +45,14 @@ dependencies {
 }
 
 val copyDebugAARToAddons by tasks.registering(Copy::class) {
+    dependsOn(tasks.named("bundleDebugAar"))
     from("build/outputs/aar")
     include("$pluginName-debug.aar")
     into("addons/$pluginName/bin/debug")
 }
 
 val copyReleaseAARToAddons by tasks.registering(Copy::class) {
+    dependsOn(tasks.named("bundleReleaseAar"))
     from("build/outputs/aar")
     include("$pluginName-release.aar")
     into("addons/$pluginName/bin/release")
