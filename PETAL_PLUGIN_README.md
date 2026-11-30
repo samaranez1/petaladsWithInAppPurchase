@@ -16,7 +16,7 @@ demo/                           minimal Godot project
 | Dependency | Version |
 | --- | --- |
 | Godot Android library | `4.7.2.stable` |
-| Petal Ads SDK (`ads-prime`) | `13.4.91.300` |
+| Petal Ads SDK (`ads-prime`) | `3.4.91.300` |
 | Huawei IAP | `6.13.0.300` |
 | AGC plugin | `1.9.6.300` |
 

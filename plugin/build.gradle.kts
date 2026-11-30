@@ -39,7 +39,7 @@ android {
 
 dependencies {
     implementation("org.godotengine:godot:4.7.2.stable")
-    implementation("com.huawei.hms:ads-prime:13.4.91.300")
+    implementation("com.huawei.hms:ads-prime:3.4.91.300")
     implementation("com.huawei.hms:iap:6.13.0.300")
     implementation("com.huawei.agconnect:agconnect-core:1.9.6.300")
 }

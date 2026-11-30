@@ -29,7 +29,7 @@ class AndroidExportPlugin extends EditorExportPlugin:
 
 	func _get_android_dependencies(_platform: EditorExportPlatform, _debug: bool) -> PackedStringArray:
 		return PackedStringArray([
-			"com.huawei.hms:ads-prime:13.4.91.300",
+			"com.huawei.hms:ads-prime:3.4.91.300",
 			"com.huawei.hms:iap:6.13.0.300",
 			"com.huawei.agconnect:agconnect-core:1.9.6.300",
 		])
