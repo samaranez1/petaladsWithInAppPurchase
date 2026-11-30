@@ -135,10 +135,11 @@ class GodotPetalPlugin(godot: Godot) : GodotPlugin(godot) {
         iap.onActivityResult(currentActivity, requestCode, resultCode, data)
     }
 
-    private fun withActivity(
-        action: (Activity) -> Unit,
-        onUnavailable: () -> Unit = { emitSignal("ad_failed", "plugin", -1) }
-    ) {
+    private fun withActivity(action: (Activity) -> Unit) {
+        withActivity(action, { emitSignal("ad_failed", "plugin", -1) })
+    }
+
+    private fun withActivity(action: (Activity) -> Unit, onUnavailable: () -> Unit) {
         runOnUiThread {
             val currentActivity = activity
             if (currentActivity == null) {
