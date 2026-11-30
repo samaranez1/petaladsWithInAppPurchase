@@ -12,3 +12,16 @@
 # OS / editor noise
 .DS_Store
 *.swp
+
+# Godot generated Android build
+android/build/
+demo/android/build/
+*.apk
+agconnect-services.json
+
+android/build/
+demo/android/build/
+*.apk
+agconnect-services.json
+addons/GodotPetal/bin/
+demo/addons/GodotPetal/bin/

@@ -6,7 +6,7 @@ pluginManagement {
         maven("https://developer.huawei.com/repo/")
     }
     plugins {
-        id("com.huawei.agconnect") version "1.9.6.300" apply false
+        id("com.huawei.agconnect") version "1.9.6.301" apply false
     }
 }
 
