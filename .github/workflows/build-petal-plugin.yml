@@ -35,6 +35,13 @@ jobs:
           find addons demo/addons -name "*.aar"
           ls -R addons/GodotPetal
 
+      - name: Collect AARs into addon
+        run: |
+          mkdir -p addons/GodotPetal/bin
+          cp plugin/build/outputs/aar/*-debug.aar addons/GodotPetal/bin/GodotPetal-debug.aar
+          cp plugin/build/outputs/aar/*-release.aar addons/GodotPetal/bin/GodotPetal-release.aar
+          ls -l addons/GodotPetal/bin
+
       - name: Upload Godot addon
         uses: actions/upload-artifact@v4
         with:
