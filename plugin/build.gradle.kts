@@ -70,6 +70,6 @@ tasks.named("assemble").configure {
     finalizedBy(copyAddonsToDemo)
 }
 
-tasks.named<Delete>("clean").apply {
+tasks.named<Delete>("clean").configure {
     dependsOn(cleanDemoAddons)
 }
