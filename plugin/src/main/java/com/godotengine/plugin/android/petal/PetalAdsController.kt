@@ -10,10 +10,10 @@ import com.huawei.hms.ads.AdParam
 import com.huawei.hms.ads.BannerAdSize
 import com.huawei.hms.ads.HwAds
 import com.huawei.hms.ads.InterstitialAd
-import com.huawei.hms.ads.Reward
-import com.huawei.hms.ads.RewardAd
-import com.huawei.hms.ads.RewardAdLoadListener
-import com.huawei.hms.ads.RewardAdStatusListener
+import com.huawei.hms.ads.reward.Reward
+import com.huawei.hms.ads.reward.RewardAd
+import com.huawei.hms.ads.reward.RewardAdLoadListener
+import com.huawei.hms.ads.reward.RewardAdStatusListener
 import com.huawei.hms.ads.banner.BannerView
 
 class PetalAdsController(private val emit: (String, Array<Any?>) -> Unit) {
