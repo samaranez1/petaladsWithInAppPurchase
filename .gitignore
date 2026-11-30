@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.translation
+
+# Exported builds
+/build/
+/export/
+*.pck
+*.zip
+
+# OS / editor noise
+.DS_Store
+*.swp

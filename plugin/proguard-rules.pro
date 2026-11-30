@@ -1,0 +1,4 @@
+-keep class com.huawei.hms.ads.** { *; }
+-keep class com.huawei.hms.iap.** { *; }
+-keep class com.huawei.agconnect.** { *; }
+-keep class com.godotengine.plugin.android.petal.** { *; }

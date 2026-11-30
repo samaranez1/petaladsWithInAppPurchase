@@ -1,0 +1,82 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Layout" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Layout"]
+layout_mode = 2
+text = "GodotPetal"
+horizontal_alignment = 1
+
+[node name="Status" type="Label" parent="Layout"]
+layout_mode = 2
+text = "Starting"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="InitButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "INIT"
+
+[node name="BannerButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "LOAD BANNER"
+
+[node name="InterstitialButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "SHOW INTERSTITIAL"
+
+[node name="RewardedButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "SHOW REWARDED"
+
+[node name="ProductId" type="LineEdit" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+placeholder_text = "Product ID"
+text = "Consumable_1"
+
+[node name="QueryProductsButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "QUERY PRODUCT"
+
+[node name="PurchaseButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "PURCHASE"
+
+[node name="RestoreButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "RESTORE PURCHASES"
+
+[node name="ConsumeButton" type="Button" parent="Layout"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = "CONSUME LAST TOKEN"

@@ -1,0 +1,21 @@
+config_version=5
+
+[application]
+
+config/name="GodotPetal Demo"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=540
+window/size/viewport_height=960
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotPetal/plugin.cfg")
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0.02, 0.03, 0.06, 1)
